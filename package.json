@@ -1,0 +1,13 @@
+{
+  "name": "terminator-tools",
+  "version": "1.0.0",
+  "description": "Utilities and tools for the Terminator AI assistant",
+  "main": "crypto-monitor.js",
+  "scripts": {
+    "monitor": "node crypto-monitor.js",
+    "news": "node news-brief.js"
+  },
+  "keywords": ["crypto", "trading", "news", "ai"],
+  "author": "Terminator AI",
+  "license": "MIT"
+}
